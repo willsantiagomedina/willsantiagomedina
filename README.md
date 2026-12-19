@@ -2,7 +2,7 @@
 
 <h3 align="center">welcome to my profile</h3>
 
-<p align="center">i build backend systems, AI tools, and plugins for Neovim.</p>
+<p align="center">i build backend systems, open source apps, and plugins for Neovim.</p>
 
 <p align="center">
   <strong><a href="https://willsantiago.me/">Website</a> | <a href="https://x.com/santwill02">X</a> | <a href="https://www.linkedin.com/in/will-santiago/">LinkedIn</a> | <a href="mailto:contact.willsantiago@gmail.com">Email</a></strong>

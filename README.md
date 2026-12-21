@@ -13,7 +13,7 @@
 </p>
 <p align="center">
   <a href="nekotype.willsantiago.me">
-    <img src="https://nekotype.willsantiago.me/readme.svg"
+    <img src="https://neko-type.vercel.app/readme.svg"
          alt="NekoType" width="368" />
   </a>
 </p>

@@ -11,3 +11,9 @@
 <p align="center">
   <a href="https://willsantiago.me/projects/">Projects</a> · <a href="https://willsantiago.me/writing/">Writing</a>
 </p>
+<p align="center">
+  <a href="https://neko-type.vercel.app">
+    <img src="https://neko-type.vercel.app/readme.svg"
+         alt="NekoType" width="368" />
+  </a>
+</p>
